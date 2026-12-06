@@ -28,4 +28,4 @@ En un pull request, indica:
 - Cómo probaste el cambio.
 - Si afecta a los guardados existentes.
 
-**Nota sobre licencia:** antes de aceptar contribuciones o redistribuir código, el titular del repositorio debe escoger y publicar una licencia compatible con los derechos de todos los autores y recursos incluidos.
+Las contribuciones de código y documentación se publican bajo la [licencia MIT](LICENSE). Si propones una imagen, indica su origen y los permisos de uso.

@@ -64,4 +64,4 @@ Proyecto educativo en desarrollo. Algunas funciones están sujetas a cambios. An
 
 ## Licencia
 
-La licencia del código está pendiente de confirmación. También falta verificar la procedencia de las imágenes en `assets/fondos/` y `assets/sprites/`. La licencia del código y los permisos de esos recursos se documentarán aquí cuando se confirmen.
+El código y la documentación se distribuyen bajo la [licencia MIT](LICENSE). Esa licencia no cubre las imágenes provisionales de `assets/`.

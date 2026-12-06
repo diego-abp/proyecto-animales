@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Archivos de ejecución y guardados nuevos
+guardados/*.json
+guardados/backups/
+guardados/*_tmp.json
+guardados/*_backup*.json
+
+# Mantener archivos existentes bajo seguimiento hasta revisarlos

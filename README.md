@@ -15,13 +15,19 @@ Proyecto educativo de simulación de un ecosistema desarrollado en Python, con p
 - Python 3.
 - [Pygame](https://www.pygame.org/) para la visualización gráfica.
 
-Instalación de Pygame:
+Desde la raíz del repositorio, crea un entorno virtual e instala la dependencia:
+
+```bash
+python -m venv .venv
+```
+
+Activa el entorno con `source .venv/bin/activate` en Linux o macOS, o con `.venv\Scripts\Activate.ps1` en PowerShell. Luego ejecuta:
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-Se recomienda crear y activar previamente un entorno virtual de Python. En sistemas Linux, Tkinter puede requerir un paquete separado si se usa la interfaz alternativa.
+En Linux, Tkinter puede requerir un paquete adicional si se usa la interfaz alternativa.
 
 ## Ejecución
 
@@ -58,4 +64,4 @@ Proyecto educativo en desarrollo. Algunas funciones están sujetas a cambios. An
 
 ## Licencia
 
-**Pendiente de elección por el titular del repositorio.** Un repositorio público no se convierte automáticamente en software de código abierto: hace falta una licencia explícita. Se añadirá cuando el propietario confirme los derechos y las condiciones de uso.
+La licencia del código está pendiente de confirmación. También falta verificar la procedencia de las imágenes en `assets/fondos/` y `assets/sprites/`. La licencia del código y los permisos de esos recursos se documentarán aquí cuando se confirmen.
